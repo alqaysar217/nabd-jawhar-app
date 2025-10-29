@@ -1,0 +1,125 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-banner",
+      "description": "Doctor checking patient at home",
+      "imageUrl": "https://images.unsplash.com/photo-1666214278797-b2cc1b12be76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkb2N0b3IlMjBwYXRpZW50fGVufDB8fHx8MTc2MTU3MjUxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "doctor patient"
+    },
+    {
+      "id": "about-us",
+      "description": "Team of nurses",
+      "imageUrl": "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtZWRpY2FsJTIwdGVhbXxlbnwwfHx8fDE3NjE1NzM1NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "medical team"
+    },
+    {
+      "id": "service-1",
+      "description": "Nurse with stethoscope",
+      "imageUrl": "https://images.unsplash.com/photo-1624727828489-a1e03b79bba8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxudXJzZXxlbnwwfHx8fDE3NjE1NTQ1NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nurse"
+    },
+    {
+      "id": "service-2",
+      "description": "IV drip",
+      "imageUrl": "https://images.unsplash.com/photo-1583830379747-195159d0de82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxpdiUyMGRyaXB8ZW58MHx8fHwxNzYxNTc2NzE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "iv drip"
+    },
+    {
+      "id": "service-3",
+      "description": "Nurse helping elderly person",
+      "imageUrl": "https://images.unsplash.com/photo-1559234938-b60fff04894d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxlbGRlcmx5JTIwY2FyZXxlbnwwfHx8fDE3NjE0OTMwNTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "elderly care"
+    },
+    {
+      "id": "service-4",
+      "description": "Nurse with a child",
+      "imageUrl": "https://images.unsplash.com/photo-1578349035260-9f3d4042f1f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGlsZCUyMGNhcmV8ZW58MHx8fHwxNzYxNTc2NzE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "child care"
+    },
+    {
+      "id": "service-5",
+      "description": "Blood pressure monitor",
+      "imageUrl": "https://images.unsplash.com/photo-1700832082152-0416a3ee5e60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxibG9vZCUyMHByZXNzdXJlfGVufDB8fHx8MTc2MTU3NjcxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blood pressure"
+    },
+    {
+      "id": "service-6",
+      "description": "Post-operative care",
+      "imageUrl": "https://images.unsplash.com/photo-1583966832159-9baaa6c1cdcc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwYXRpZW50JTIwcmVjb3Zlcnl8ZW58MHx8fHwxNzYxNTMyMzI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "patient recovery"
+    },
+ {
+      "id": "nurse-1",
+      "description": "Portrait of a male nurse from Yemen",
+      "imageUrl": "/1.png",
+      "imageHint": "yemeni man"
+    },
+    {
+      "id": "nurse-2",
+      "description": "Portrait of a female nurse from Yemen",
+      "imageUrl": "/6.png",
+      "imageHint": "yemeni woman"
+    },
+    {
+      "id": "nurse-3",
+      "description": "Portrait of a female nurse smiling",
+      "imageUrl": "/5.png",
+      "imageHint": "smiling nurse"
+    },
+    {
+      "id": "nurse-4",
+      "description": "Portrait of a male nurse with glasses",
+      "imageUrl": "/4.png",
+      "imageHint": "male nurse"
+    },
+
+    {
+      "id": "nurse-female-generic-1",
+      "description": "Portrait of a female nurse",
+      "imageUrl": "/3.png",
+      "imageHint": "female nurse"
+    },
+    {
+      "id": "nurse-female-generic-2",
+      "description": "Portrait of another female nurse",
+      "imageUrl": "/2.png",
+      "imageHint": "female professional"
+    },
+    {
+      "id": "nurse-female-generic-3",
+      "description": "Portrait of a third female nurse",
+      "imageUrl": "/8.png",
+      "imageHint": "nurse portrait"
+    },
+    {
+      "id": "nurse-male-generic-2",
+      "description": "Portrait of an Indian male nurse",
+      "imageUrl": "/11.png",
+      "imageHint": "indian doctor"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Avatar of a man",
+      "imageUrl": "/9.png",
+      "imageHint": "man avatar"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Avatar of a woman",
+      "imageUrl": "/11.png",
+      "imageHint": "woman avatar"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Avatar of a man with glasses",
+      "imageUrl": "https://images.unsplash.com/photo-1612694790876-bec1383fbb40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBnbGFzc2VzfGVufDB8fHx8MTc2MTQ4MDI2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man glasses"
+    },
+    {
+      "id": "contact-map",
+      "description": "Street map of a city",
+      "imageUrl": "https://images.unsplash.com/photo-1569922001335-37b912c69c6f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdHJlZXQlMjBtYXB8ZW58MHx8fHwxNzYyMDgwNDMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "street map"
+    }
+  ]
+}
